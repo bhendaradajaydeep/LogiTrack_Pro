@@ -1,7 +1,9 @@
 import customtkinter as ctk
 
 from config import APP_NAME
-from pages.login_page import LoginPage
+from pages.login_page import LoginPage   
+
+
 from pages.app_shell import AppShell
 
 

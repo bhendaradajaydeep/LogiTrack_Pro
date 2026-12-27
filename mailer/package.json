@@ -1,0 +1,13 @@
+{
+  "name": "logitrack-pro-mailer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nodemailer OTP email sender for LogiTrack Pro",
+  "main": "send_otp.js",
+  "scripts": {
+    "send-otp": "node send_otp.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
